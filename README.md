@@ -22,7 +22,7 @@ Currently, I'm improving my software engineering skills, working on personal pro
 
 ### Let's Connect
 
-- **LinkedIn:** [Mahera Keshan](https://linkedin.com/in/mahera-keshan)
+- **LinkedIn:** [Mahera Keshan](https://www.linkedin.com/in/mahera-keshan-4611a632b/)
 - **Email:** [mahera.keshan0@gmail.com](mailto:mahera.keshan0@gmail.com)
 - **GitHub:** [MaheraKeshan](https://github.com/MaheraKeshan)
 
