@@ -1,40 +1,26 @@
-## Profile
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=maherakeshan&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=maherakeshan&mode=dark&v=2026-11-11" width="100%" alt="Mahera Keshan's code pet" />
+</picture>
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=maherakeshan"><img src="https://www.gitskins.com/api/section/hero?username=maherakeshan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143256973%3Fu%3D7aafd385e738c6dc269973da506173fe489267b3%26v%3D4" alt="maherakeshan hero visual" /></a>
-</p>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-**Mahera Keshan** · Frontend or full-stack engineer
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=maherakeshan&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=maherakeshan&mode=dark&v=2026-11-11" width="100%" alt="About Mahera Keshan: Software Engineering Graduate (BSc Hons, London Metropolitan University) | Full-Stack Developer | JavaScript, TypeScript, Python, C# | React, Next.js, Node.js" />
+</picture>
 
-## About
+<a href="https://github.com/MaheraKeshan/the-fashion-store"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=0&r=the-fashion-store&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=0&r=the-fashion-store&mode=dark&v=2026-11-11" width="49%" alt="the-fashion-store: A full-stack MERN e-commerce platform for a modern fashion retail store, featuring product management, shopping cart, secure checkout, inventory management, and an admin dashboard." /></picture></a> <a href="https://github.com/MaheraKeshan/Smart-Banking-Assistant-AI-Chatbot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=1&r=Smart-Banking-Assistant-AI-Chatbot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=1&r=Smart-Banking-Assistant-AI-Chatbot&mode=dark&v=2026-11-11" width="49%" alt="Smart-Banking-Assistant-AI-Chatbot: Smart Banking Assistant is a conversational chatbot for a fictional institution, Smart Bank. It understands natural-language questions about loans, credit cards, account management, fund transfers, balances and interest rates, and replies with context-appropriate answers." /></picture></a>
+<a href="https://github.com/MaheraKeshan/Re-Source-AI-Powered-B2B-SaaS-Marketplace-Backend-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=2&r=Re-Source-AI-Powered-B2B-SaaS-Marketplace-Backend-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=2&r=Re-Source-AI-Powered-B2B-SaaS-Marketplace-Backend-&mode=dark&v=2026-11-11" width="49%" alt="Re-Source-AI-Powered-B2B-SaaS-Marketplace-Backend-: Re-Source is a cloud-based, multi-tenant Software-as-a-Service (SaaS) marketplace that facilitates industrial symbiosis in Sri Lanka, a model where the waste stream of one organization becomes the input of another." /></picture></a> <a href="https://github.com/MaheraKeshan/UniManage-Course-Management-System"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=3&r=UniManage-Course-Management-System&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=maherakeshan&i=3&r=UniManage-Course-Management-System&mode=dark&v=2026-11-11" width="49%" alt="UniManage-Course-Management-System: UniManage Course Management System (UCMS) is a web application that supports day-to-day academic activities in a university. It provides role-based functionality for students, lecturers and administrators, and is built on ASP.NET MVC with a MySQL backend." /></picture></a>
 
-Software Engineering Graduate (BSc Hons, London Metropolitan University) | Full-Stack Developer | JavaScript, TypeScript, Python, C# | React, Next.js, Node.js, 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=maherakeshan&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=maherakeshan&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, TypeScript, CSS, HTML, Python, C#" />
+</picture>
 
-- 📍 Based in **Colombo, Sri Lanka**
-- 👥 **1** followers · **2** following
-
-## Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-F7DF1E?style=for-the-badge&logo=ASP.NET&logoColor=blue)
-
-## Signals
-
-<table>
-<tr><td align="center"><b>12</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>324</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Projects
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=maherakeshan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143256973%3Fu%3D7aafd385e738c6dc269973da506173fe489267b3%26v%3D4" alt="maherakeshan projects visual" />
-</p>
-
-## Contact
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=maherakeshan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143256973%3Fu%3D7aafd385e738c6dc269973da506173fe489267b3%26v%3D4" alt="maherakeshan social visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=maherakeshan&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=maherakeshan&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 <a href="https://github.com/maherakeshan">GitHub</a>
-
-<p align="center"><sub>Mahera Keshan · <a href="https://www.gitskins.com/readme-generator?template=community-mani-developer-portfolio-pz5g">Mani Developer Portfolio</a> template by <a href="https://www.gitskins.com/creators/tylerderdan1">@tylerderdan1</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=maherakeshan">GitSkins</a></sub></p>
